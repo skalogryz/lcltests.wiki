@@ -20,6 +20,11 @@ This is Windows test. Presumably Windows WS is the iconic one where everything w
 
 This is Carbon test (as of r55528)
 
-(Note, that for whatever reason the string "pmCopy" is missing :( ) 
+(Note, that  string "pmCopy" is missing :( Apparently "BlendMode" should deactivated whenever drawing text ) 
 
 [[https://github.com/skalogryz/lcltests/blob/img/penmodetest_carbon-55528.png|alt=penmode image]]
+
+With a bit of Carbon-WS adjustments (r55553), we're getting results close to what Windows is doing.
+
+[[https://github.com/skalogryz/lcltests/blob/img/penmodetest_carbon-fix2.png|alt=penmode image]]
+
